@@ -1,7 +1,6 @@
 import html
 
 import streamlit as st
-# import streamlit.components.v1 as components
 
 from analyzer import analyze, extract_text
 
@@ -909,28 +908,3 @@ if analyze_clicked:
         else:
             show_results(result)
 
-# # ---------- Debug outline (remove before deploying) ----------
-# components.html(
-#     """
-#     <script>
-#     (function () {
-#         const doc = window.parent.document;
-
-#         function addRedBorders() {
-#             doc.querySelectorAll('div').forEach(function (el) {
-#                 el.style.outline = '1px solid red';
-#                 el.style.outlineOffset = '-1px';
-#             });
-#         }
-
-#         addRedBorders();
-
-#         new MutationObserver(addRedBorders).observe(doc.body, {
-#             childList: true,
-#             subtree: true
-#         });
-#     })();
-#     </script>
-#     """,
-#     height=0,
-# )
